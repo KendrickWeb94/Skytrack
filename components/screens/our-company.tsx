@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 
 type TabKey = "mission" | "vision" | "value";
 
@@ -26,7 +27,7 @@ export default function OurCompany() {
   };
 
   return (
-    <div className="md-container pb-24 w-full">
+    <div className="md-container hidden pb-24 w-full">
       <div className="w-full grid grid-cols-1 md-container md:grid-cols-2 md:items-center gap-8 justify-center">
         {/* LEFT SIDE - TEXT CONTENT */}
         <div>
@@ -42,12 +43,12 @@ export default function OurCompany() {
             <span className="text-gray-900">Contractors</span>
           </h2>
 
-          <p className="text-gray-600 mb-8 leading-relaxed">
+          {/* <p className="text-gray-600 mb-8 leading-relaxed">
             Ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit,
             sed quia sit consequuntur magni dolores eos qui ratione voluptatem
             sequi nesciunt. Neque porro dolor set quisquam est, qui dolorem
             ipsum quia dolor sit amet, consectetur adipisci velit.
-          </p>
+          </p> */}
 
           {/* Tabs */}
           <div className="flex border-b border-gray-200 mb-6">
@@ -116,10 +117,13 @@ export default function OurCompany() {
 
         {/* RIGHT SIDE - IMAGE (kept as original) */}
         <div className="md:h-[500px] h-full w-full relative">
-          <img
+          <Image
+            width={500}
+            height={500}
+            loading="lazy"
             src="/element-6.png"
             alt="element-6"
-            className="w-full h-full object-contain rounded-xl"
+            className="w-full h-full object-cover rounded-xl"
           />
         </div>
       </div>

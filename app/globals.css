@@ -7,7 +7,6 @@
   --secondary: #00aff0;
   --font-primary: "Inter", sans-serif;
   --font-secondary: "Stack Sans Text", sans-serif;
-
   --heading: oklch(12.9% 0.042 264.695);
   --heading-secondary: oklch(27.9% 0.041 260.031);
   --paragraph: oklch(55.1% 0.027 264.364);
@@ -59,7 +58,7 @@ body {
 }
 
 .hero-section {
-  background: url("/hero.jpg");
+  background: url("https://duchilaenergies.com/build/assets/hero-DLzr4U_J.jpg");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -91,6 +90,9 @@ body {
   .btn {
     @apply px-4 py-2 rounded-xl w-fit text-sm text-white border-b-4  font-medium bg-secondary/60 hover:bg-transparent border border-secondary transition;
   }
+  .btn-primary {
+    @apply px-4 py-2 rounded-xl w-fit text-sm text-white border-b-4  font-medium bg-primary/60 hover:bg-primary border border-primary transition;
+  }
   .btn-outline {
     @apply px-4 py-2 rounded-xl w-fit text-sm text-gray-900 border-white border-b-4  font-medium bg-white/90 border  transition;
   }
@@ -113,7 +115,7 @@ button {
 }
 .grid-cat-2 {
   display: grid;
-  gap: 0rem;
+  gap: 1rem;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
 }
 

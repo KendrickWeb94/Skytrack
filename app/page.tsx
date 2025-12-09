@@ -4,7 +4,7 @@ import Innovation from "@/components/screens/innovation";
 import OurCompany from "@/components/screens/our-company";
 import OurProjects from "@/components/screens/our-projects";
 import OurServices from "@/components/screens/our-services";
-
+import Testimonials from "@/components/screens/testimonials";
 import WhyChooseUs from "@/components/screens/why-choose-us";
 
 import React from "react";
@@ -20,6 +20,7 @@ export default function Home() {
         <OurCompany />
         <WhyChooseUs />
         <OurServices />
+        <Testimonials />
         <div className="pt-24"></div>
       </main>
     </React.Fragment>

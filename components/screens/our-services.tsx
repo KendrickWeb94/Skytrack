@@ -1,5 +1,6 @@
 import { ServicesData } from "@/data/company-info";
 import { Blocks, Crown, MapPin } from "lucide-react";
+import Image from "next/image";
 
 export default function OurServices() {
   return (
@@ -17,7 +18,7 @@ export default function OurServices() {
       </div>
       <div className="space-y-16 w-full">
         {ServicesData.map((item) => {
-          // @ts-ignore
+          // @ts-expect-error item.id type not explicitly number
           const isEven = item.id % 2 === 0;
 
           return (
@@ -30,7 +31,10 @@ export default function OurServices() {
               `}
             >
               {/* IMAGE */}
-              <img
+              <Image
+                loading="lazy"
+                width={300}
+                height={400}
                 src={item.image}
                 alt="service-image"
                 className="h-48 md:h-full max-w-full md:max-w-[300px] object-cover w-full"

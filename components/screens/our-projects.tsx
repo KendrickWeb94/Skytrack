@@ -1,6 +1,7 @@
 "use client";
 
 import { ChevronRightIcon } from "lucide-react";
+import Image from "next/image";
 import { useState } from "react";
 
 export default function OurProjects() {
@@ -29,10 +30,13 @@ export default function OurProjects() {
              `}
             >
               <div className="flex items-center gap-2">
-                <img
+                <Image
+                  loading="lazy"
                   src="/Project-1.jpg"
                   className="size-12 rounded-lg"
-                  alt=""
+                  alt="project image"
+                  width={300}
+                  height={300}
                 />
 
                 <h1
@@ -56,10 +60,13 @@ export default function OurProjects() {
              `}
             >
               <div className="flex items-center gap-2">
-                <img
+                <Image
+                  loading="lazy"
                   src="/Project-2.jpg"
                   className="size-12 rounded-lg"
-                  alt=""
+                  alt="project image"
+                  width={300}
+                  height={300}
                 />
 
                 <h1
@@ -83,10 +90,13 @@ export default function OurProjects() {
              `}
             >
               <div className="flex items-center gap-2">
-                <img
+                <Image
+                  loading="lazy"
                   src="/Project-3.jpg"
                   className="size-12 rounded-lg"
-                  alt=""
+                  alt="project image"
+                  width={300}
+                  height={300}
                 />
 
                 <h1
@@ -116,10 +126,13 @@ export default function OurProjects() {
                     Lagos State. The building features state-of-the-art
                     facilities, ample parking space.
                   </p>
-                  <img
+                  <Image
+                    loading="lazy"
                     src="/Project-1.jpg"
                     className="h-[300px] rounded-md max-w-xl w-full"
                     alt="project image"
+                    width={300}
+                    height={300}
                   />
                 </div>
               )}
@@ -133,10 +146,13 @@ export default function OurProjects() {
                     Island area of Lagos. The complex offers modern amenities,
                     24/7 security, and easy access to major business districts.
                   </p>
-                  <img
+                  <Image
+                    loading="lazy"
                     src="/Project-2.jpg"
                     className="h-[300px] rounded-md max-w-xl w-full"
                     alt="project image"
+                    width={300}
+                    height={300}
                   />
                 </div>
               )}
@@ -150,10 +166,13 @@ export default function OurProjects() {
                     Lekki, Lagos. The estate features modern apartments, lush
                     greenery, and top-notch security.
                   </p>
-                  <img
+                  <Image
+                    loading="lazy"
                     src="/Project-3.jpg"
                     className="h-[300px] rounded-md max-w-xl w-full"
                     alt="project image"
+                    width={300}
+                    height={300}
                   />
                 </div>
               )}

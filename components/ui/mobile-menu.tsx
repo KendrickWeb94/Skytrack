@@ -17,7 +17,7 @@ export default function MobileMenu({ isOpen }: AnimatedHamburgerProps) {
 
   return (
     <aside
-      className={`bg-white text-heading fixed  transition-all  top-0 ease-in-out delay-500 duration-500 left-0 w-full block z-40 xlg:hidden ${
+      className={`bg-white text-heading fixed  transition-all  top-0 ease-in-out delay-200 duration-300 left-0 w-full block z-40 xlg:hidden ${
         isOpen ? "h-dvh w-full overflow-auto" : "h-0 w-0 overflow-hidden"
       }`}
     >

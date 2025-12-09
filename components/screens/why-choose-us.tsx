@@ -26,11 +26,11 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+    <div className=" max-w-[98%] md:max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 ">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         {/* Left Column */}
         <div>
-          <button className="px-6 py-2 border border-primary text-primary rounded-full text-sm font-medium mb-6 hover:bg-primary/50 transition-colors">
+          <button className=" text-primary rounded-full text-sm font-semibold mb-6  transition-colors">
             Why Choose Us
           </button>
           <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight">
@@ -54,17 +54,20 @@ export default function WhyChooseUs() {
         {features.map((feature) => {
           const IconComponent = feature.icon;
           return (
-            <div key={feature.id} className="flex flex-col items-start  pt-8">
-              <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center mb-6">
+            <div
+              key={feature.id}
+              className="flex flex-col items-start shadow-sm border border-gray-400/5 p-8 rounded-xl  space-y-8"
+            >
+              <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center">
                 <IconComponent
                   className="w-10 h-10 text-white"
                   strokeWidth={2}
                 />
               </div>
-              <h3 className="text-xl sm:text-xl border-t pt-8  border-gray-300/70 font-semibold text-gray-700 mb-3">
+              <h3 className="text-xl sm:text-xl   border-gray-300/70 font-semibold text-gray-700">
                 {feature.id}. {feature.title}
               </h3>
-              <p className="text-gray-600 text-base border-b pb-8 border-gray-300/70 leading-relaxed">
+              <p className="text-gray-600 text-base  border-gray-300/70 leading-relaxed">
                 {feature.description}
               </p>
             </div>

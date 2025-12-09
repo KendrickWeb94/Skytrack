@@ -9,6 +9,7 @@ export default function Logo() {
         alt="Skytrack West Africa  Logo"
         width={90}
         height={50}
+        loading="lazy"
         className="object-contain w-28 h-auto saturate-xs"
       />
     </Link>

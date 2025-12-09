@@ -59,10 +59,10 @@ const brands = [
 export default function TrustedBrands() {
   return (
     <section className="w-full py-8">
-      <div className="max-w-7xl mx-auto px-4">
+      <div className="max-w-5xl mx-auto px-4">
         <div className="text-center mb-3">
           <p className="text-white/60">
-            Trusted by 8000+ partners & customers globall
+            Trusted by 8000+ partners & customers globally
           </p>
         </div>
 
@@ -89,6 +89,7 @@ export default function TrustedBrands() {
                 src={brand.src}
                 alt={brand.name}
                 width={brand.width}
+                loading="lazy"
                 height={brand.height}
                 className="object-contain h-8 w-auto saturate-xs hover:saturate-none transition"
               />

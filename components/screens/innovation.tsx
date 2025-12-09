@@ -3,17 +3,18 @@ import Image from "next/image";
 
 export default function Innovation() {
   return (
-    <div className="space-y-12 stat-bg my-24 pt-16">
+    <div className="space-y-12 bg-primary/50 my-24 pt-16">
       <div className="md-container w-full flex-wrap-reverse flex items-center">
-        <img
+        <Image
           src={"/element-5.png"}
           alt="stats"
-          // width={300}
-          // height={400}
-          className="h-[400px] md:ml-52"
+          width={350}
+          height={400}
+          className="h-[400px] object-cover md:ml-52"
+          loading="lazy"
         />
         <div className="space-y-6 md:max-w-lg py-16">
-          <p className="leading-relaxed text-gray-300">
+          <p className="leading-relaxed text-gray-900">
             Make connection with customers, marketing and sales activities using
             AI to establish a tailored experience for each customer.
           </p>
@@ -22,7 +23,7 @@ export default function Innovation() {
               <HardHat className="size-16 text-white" />
               <div className="">
                 <h1 className="text-white text-6xl font-bold">100%</h1>
-                <p className="leading-relaxed text-gray-400">
+                <p className="leading-relaxed text-gray-900 font-bold">
                   Quality assurance
                 </p>
               </div>
@@ -31,7 +32,7 @@ export default function Innovation() {
               <Construction className="size-16 text-white" />
               <div className="">
                 <h1 className="text-white text-6xl font-bold">434+</h1>
-                <p className="leading-relaxed text-gray-400">
+                <p className="leading-relaxed text-gray-900 font-bold">
                   Succesful Contracts
                 </p>
               </div>
