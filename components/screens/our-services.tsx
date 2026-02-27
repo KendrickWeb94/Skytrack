@@ -16,7 +16,42 @@ export default function OurServices() {
           to meet the diverse needs of our clients.
         </p>
       </div>
-      <div className="space-y-16 w-full">
+      <div className="space-y-16 w-full grid grid-cols-1 md:grid-cols-2 gap-4  md:p-0">
+        {ServicesData.map((item) => {
+          return (
+            <div
+              key={item.id}
+              className="rounded-xl m-0 bg-gray-100/50 p-6 space-y-6"
+            >
+              <Image
+                loading="lazy"
+                width={100}
+                height={100}
+                src={item.image}
+                alt="service-image"
+                className="h-24 w-24 object-cover rounded-xl"
+              />
+              <div className="">
+                <h1 className="text-gray-900 font-medium flex md:flex-row flex-col gap-4  justify-between">
+                  {item.service}{" "}
+                  <span className="text-xs text-slate-900 font-medium font-inter">
+                    {item.location}
+                  </span>
+                </h1>
+                <span className="block w-full h-[0.5px] bg-gray-300 my-2"></span>
+                <p className="w-full md:flex-row flex-col flex justify-between gap-2 items-baseline text-sm">
+                  {item.builder}
+                  <span className="font-inter font-semibold text-gray-600">
+                    {" "}
+                    {item.budget}
+                  </span>
+                </p>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      <div className="space-y-16 w-full hidden">
         {ServicesData.map((item) => {
           // @ts-expect-error item.id type not explicitly number
           const isEven = item.id % 2 === 0;

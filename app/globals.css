@@ -118,6 +118,14 @@ button {
   gap: 1rem;
   grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
 }
+/* .grid-cat-half {
+  display: grid;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  margin: 0 !important;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+} */
 
 .grid-cat-6 {
   display: flex;
@@ -128,6 +136,13 @@ button {
 
 .stat-bg {
   background: url(../public/element-4.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.footer-bg {
+  background: url(../public/footer.png);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;

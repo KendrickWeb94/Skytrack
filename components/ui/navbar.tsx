@@ -96,7 +96,7 @@ export default function Navabr() {
         })}
       </div>
       <div className="flex items-center gap-4">
-        <button className="btn btn-primary">Get a Quote</button>
+        <button className="btn">Get a Quote</button>
         <span className="text-white xlg:hidden block cursor-pointer">
           <AnimatedHamburger isOpen={isOpen} toggleMenu={toggleMenu} />
         </span>
